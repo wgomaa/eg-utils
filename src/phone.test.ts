@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatEgyptianPhone, isEgyptianMobile, parseEgyptianPhone, toInternational } from './phone';
+import { formatEgyptianPhone, isEgyptianMobile, parseEgyptianPhone, toInternational } from './phone.js';
 
 describe('parseEgyptianPhone', () => {
   it('accepts the local form', () => {

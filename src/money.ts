@@ -1,5 +1,4 @@
-import { toArabicIndicDigits } from './digits';
-import { toLatinDigits } from './digits';
+import { toArabicIndicDigits, toLatinDigits } from './digits.js';
 
 export interface FormatEgpOptions {
   /** Use Arabic-Indic digits (١٢٣) instead of Latin ones. */

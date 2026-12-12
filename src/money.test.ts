@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatEgp, parseEgp } from './money';
+import { formatEgp, parseEgp } from './money.js';
 
 describe('formatEgp', () => {
   it('formats whole pounds with separators', () => {

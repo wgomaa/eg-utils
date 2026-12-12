@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { hasArabicDigits, toArabicIndicDigits, toLatinDigits } from './digits';
+import { hasArabicDigits, toArabicIndicDigits, toLatinDigits } from './digits.js';
 
 describe('toLatinDigits', () => {
   it('converts Arabic-Indic digits', () => {

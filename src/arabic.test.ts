@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { containsArabic, isArabic, normalizeArabic, stripTashkeel } from './arabic';
+import { containsArabic, isArabic, normalizeArabic, stripTashkeel } from './arabic.js';
 
 describe('normalizeArabic', () => {
   it('removes tashkeel and tatweel', () => {

@@ -1,4 +1,4 @@
-import { toLatinDigits } from './digits';
+import { toLatinDigits } from './digits.js';
 
 export type EgyptianOperator = 'vodafone' | 'etisalat' | 'orange' | 'we';
 
